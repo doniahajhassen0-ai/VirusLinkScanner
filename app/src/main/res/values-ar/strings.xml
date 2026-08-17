@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">فاحص الروابط</string>
+    <string name="app_title">🛡️ فاحص الروابط</string>
+    <string name="app_subtitle">تحقق من أمان أي رابط فوراً</string>
+    <string name="hint_enter_url">ألصق الرابط هنا (https://...)</string>
+    <string name="btn_scan">افحص الرابط</string>
+    <string name="btn_upgrade_pro">الترقية إلى Pro (بدون إعلانات)</string>
+    <string name="enter_valid_url">الرجاء إدخال رابط صحيح</string>
+    <string name="result_safe">✅ آمن: لم يتم رصد أي تهديد</string>
+    <string name="result_suspicious">⚠️ مشبوه: يُنصح بالحذر قبل الفتح</string>
+    <string name="result_malicious">⛔ خطر: تم رصد رابط ضار</string>
+</resources>

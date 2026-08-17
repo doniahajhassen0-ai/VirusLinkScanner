@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Link Scanner</string>
+    <string name="app_title">🛡️ Link Scanner</string>
+    <string name="app_subtitle">Check any link\'s safety instantly</string>
+    <string name="hint_enter_url">Paste the link here (https://...)</string>
+    <string name="btn_scan">Scan Link</string>
+    <string name="btn_upgrade_pro">Upgrade to Pro (No Ads)</string>
+    <string name="enter_valid_url">Please enter a valid link</string>
+    <string name="result_safe">✅ Safe: No threats detected</string>
+    <string name="result_suspicious">⚠️ Suspicious: Review before opening</string>
+    <string name="result_malicious">⛔ Dangerous: Malicious link detected</string>
+</resources>

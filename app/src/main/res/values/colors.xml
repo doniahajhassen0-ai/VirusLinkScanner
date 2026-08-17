@@ -1,0 +1,6 @@
+<resources>
+    <color name="green_safe">#43A047</color>
+    <color name="yellow_suspicious">#FDD835</color>
+    <color name="red_malicious">#E53935</color>
+    <color name="primary">#3949AB</color>
+</resources>
